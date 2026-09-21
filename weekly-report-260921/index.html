@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DataGov Weekly Report · 2026/09/21</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="brand-bar" aria-hidden="true"></div>
+
+    <nav class="date-rail" aria-label="週報日期">
+    <p class="date-rail__label">週報</p>
+    <a class="date-rail__tab is-active" href="./index.html" aria-current="page">
+      <span class="date-rail__md">09/21</span>
+      <span class="date-rail__year">2026</span>
+    </a>
+    <a class="date-rail__tab" href="../weekly-report-260911/index.html">
+      <span class="date-rail__md">09/11</span>
+      <span class="date-rail__year">2026</span>
+    </a>
+    <a class="date-rail__tab" href="../weekly-report-260903/index.html">
+      <span class="date-rail__md">09/03</span>
+      <span class="date-rail__year">2026</span>
+    </a>
+  </nav>
+
+  <header class="report-header">
+    <div class="report-header__text">
+      <h1>DataGov Weekly Report</h1>
+      <p class="support">2026/09/21｜Ph1 建模、Ph4.0 獎金、Agent Space、2026H2 時程更新</p>
+    </div>
+    <nav class="toc" aria-label="章節導覽">
+      <a href="#ch-modeling">01 Ph1 建立ERP數據模型進度現況</a>
+      <a href="#ch-bonus">02 Ph4.0 獎金數據模型進度現況</a>
+      <a href="#ch-agent-space">03 Agent Space資源與進度期待</a>
+      <a href="#ch-schedule-update">04 2026H2數據治理專案時程更新</a>
+    </nav>
+  </header>
+
+  <main class="report">
+    <section class="chapter" id="ch-modeling">
+      <header class="chapter__head">
+        <p class="chapter__num">01</p>
+        <div>
+          <h2>「Ph1 建立ERP數據模型」進度現況</h2>
+          <p class="support">簽約／出貨測試中；應收／財帳／管報待測試（皆已逾期）｜截至 2026/09/21</p>
+        </div>
+      </header>
+
+      <div class="progress-board">
+        <article class="model-card model-card--overdue">
+          <div class="model-card__top">
+            <h3>簽約訂單</h3>
+            <span class="model-card__code">dwd_so</span>
+          </div>
+          <p class="model-card__pct">97%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0.9"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-07-28">07/28</time>→<time datetime="2026-08-07">08/07</time> · 已逾期</p>
+          <p class="model-card__note">測試中</p>
+        </article>
+
+        <article class="model-card model-card--overdue">
+          <div class="model-card__top">
+            <h3>出貨銷退單</h3>
+            <span class="model-card__code">dwd_deliv_rtn</span>
+          </div>
+          <p class="model-card__pct">70%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0.1"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-08-10">08/10</time>→<time datetime="2026-08-21">08/21</time> · 已逾期</p>
+          <p class="model-card__note">測試中</p>
+        </article>
+
+        <article class="model-card model-card--overdue">
+          <div class="model-card__top">
+            <h3>應收帳款單</h3>
+            <span class="model-card__code">dwd_ar</span>
+          </div>
+          <p class="model-card__pct">67%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-08-24">08/24</time>→<time datetime="2026-09-05">09/05</time> · 已逾期</p>
+          <p class="model-card__note">待測試</p>
+        </article>
+
+        <article class="model-card model-card--overdue">
+          <div class="model-card__top">
+            <h3>財帳收款單</h3>
+            <span class="model-card__code">dwd_colln_verf</span>
+          </div>
+          <p class="model-card__pct">67%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-07">09/07</time>→<time datetime="2026-09-11">09/11</time> · 已逾期</p>
+          <p class="model-card__note">待測試</p>
+        </article>
+
+        <article class="model-card model-card--overdue">
+          <div class="model-card__top">
+            <h3>管報收入</h3>
+            <span class="model-card__code">dwd_mgmt_rev</span>
+          </div>
+          <p class="model-card__pct">67%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:1"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-14">09/14</time>→<time datetime="2026-09-18">09/18</time> · 已逾期</p>
+          <p class="model-card__note">待測試</p>
+        </article>
+      </div>
+
+      <footer class="progress-legend">
+        <span><i class="dot dot--done"></i>已完成</span>
+        <span><i class="dot dot--overdue"></i>逾期未完</span>
+        <span><i class="dot dot--active"></i>本週／近期</span>
+        <span><i class="dot dot--todo"></i>未開始</span>
+        <span class="progress-legend__note">整體平均約 73%｜負責人：設計春姬／建模宏嘉／測試春姬｜來源：數據建模進度現況.xlsx</span>
+      </footer>
+
+      <div class="model-gantt" aria-label="Ph1 模型時程甘特圖">
+        <div class="model-gantt__head">
+          <h3 class="model-gantt__title">時程甘特圖｜實際開工 → 目標完成</h3>
+          <p class="model-gantt__note">區間 2026/07/28–09/21｜藍虛線＝報告日 09/21</p>
+        </div>
+        <div class="model-gantt__body">
+          <svg class="model-gantt__svg" viewBox="0 0 1000 280" role="img" aria-label="五個模型從開工到完成日的甘特圖">
+            <line x1="160" y1="36" x2="980" y2="36" stroke="#d5deea" stroke-width="1"/>
+            <text x="160" y="24" class="gantt-axis">07/28</text>
+            <text x="220" y="24" class="gantt-axis" text-anchor="middle">08/01</text>
+            <text x="428" y="24" class="gantt-axis" text-anchor="middle">08/15</text>
+            <text x="682" y="24" class="gantt-axis" text-anchor="middle">09/01</text>
+            <text x="935" y="24" class="gantt-axis" text-anchor="middle">09/18</text>
+            <text x="980" y="24" class="gantt-axis" text-anchor="end">09/21</text>
+
+            <line x1="980" y1="40" x2="980" y2="268" stroke="#005aff" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="930" y="54" class="gantt-today">09/21</text>
+
+            <rect x="160" y="56" width="820" height="36" fill="rgba(0,0,100,0.03)"/>
+            <rect x="160" y="100" width="820" height="36" fill="rgba(0,0,100,0.015)"/>
+            <rect x="160" y="144" width="820" height="36" fill="rgba(0,0,100,0.03)"/>
+            <rect x="160" y="188" width="820" height="36" fill="rgba(0,0,100,0.015)"/>
+            <rect x="160" y="232" width="820" height="36" fill="rgba(0,0,100,0.03)"/>
+
+            <text x="8" y="78" class="gantt-label">簽約訂單</text>
+            <text x="8" y="122" class="gantt-label">出貨銷退單</text>
+            <text x="8" y="166" class="gantt-label">應收帳款單</text>
+            <text x="8" y="210" class="gantt-label">財帳收款單</text>
+            <text x="8" y="254" class="gantt-label">管報收入</text>
+
+            <rect x="160" y="64" width="149.1" height="20" rx="3" fill="#ff8a98" stroke="#c43b4c"/>
+            <text x="168" y="78" class="gantt-bar-text">07/28–08/07</text>
+
+            <rect x="353.8" y="108" width="164" height="20" rx="3" fill="#ff8a98" stroke="#c43b4c"/>
+            <text x="362" y="122" class="gantt-bar-text">08/10–08/21</text>
+
+            <rect x="562.5" y="152" width="178.9" height="20" rx="3" fill="#ff8a98" stroke="#c43b4c"/>
+            <text x="570" y="166" class="gantt-bar-text">08/24–09/05</text>
+
+            <rect x="771.3" y="196" width="59.6" height="20" rx="3" fill="#ff8a98" stroke="#c43b4c"/>
+            <text x="775" y="210" class="gantt-bar-text gantt-bar-text--sm">09/07–11</text>
+
+            <rect x="875.6" y="240" width="59.6" height="20" rx="3" fill="#ff8a98" stroke="#c43b4c"/>
+            <text x="880" y="254" class="gantt-bar-text gantt-bar-text--sm">09/14–18</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Ph4.0 獎金數據模型進度現況 -->
+    <section class="chapter" id="ch-bonus">
+      <header class="chapter__head">
+        <p class="chapter__num">02</p>
+        <div>
+          <h2>
+            <a
+              class="chapter__title-link"
+              href="https://digiwin0-my.sharepoint.com/:x:/r/personal/chiaca_digiwin_com/_layouts/15/Doc.aspx?action=edit&sourcedoc=%7B6cbfef4c-7eb9-482d-a3a1-4097a93f9f94%7D&wdExp=TEAMS-TREATMENT&web=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="開啟 SharePoint 原檔"
+            >Ph4.0 獎金數據模型進度現況</a>
+          </h2>
+          <p class="support">規劃師資料／出貨業績建模中；其餘尚未開始｜三波時程 9/21–10/09｜截至 2026/09/21｜點標題開原檔</p>
+        </div>
+      </header>
+
+      <div class="progress-board progress-board--nine" aria-label="獎金模型進度">
+        <article class="model-card model-card--active">
+          <div class="model-card__top">
+            <h3>規劃師資料</h3>
+            <span class="model-card__code">sales_profile</span>
+          </div>
+          <p class="model-card__pct">23%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0.7"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-21">09/21</time>→<time datetime="2026-09-25">09/25</time> · 設計進行中</p>
+          <p class="model-card__note">建模中</p>
+        </article>
+
+        <article class="model-card model-card--active">
+          <div class="model-card__top">
+            <h3>出貨業績</h3>
+            <span class="model-card__code">deliv_perf</span>
+          </div>
+          <p class="model-card__pct">17%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0.5"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-21">09/21</time>→<time datetime="2026-09-25">09/25</time> · 建模中</p>
+          <p class="model-card__note">建模中</p>
+        </article>
+
+        <article class="model-card model-card--todo">
+          <div class="model-card__top">
+            <h3>沖款業績</h3>
+            <span class="model-card__code">ac_clear_perf</span>
+          </div>
+          <p class="model-card__pct">0%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-21">09/21</time>→<time datetime="2026-09-25">09/25</time> · 尚未開始</p>
+          <p class="model-card__note">未開始</p>
+        </article>
+
+        <article class="model-card model-card--todo">
+          <div class="model-card__top">
+            <h3>業績調整明細</h3>
+            <span class="model-card__code">perf_adj</span>
+          </div>
+          <p class="model-card__pct">0%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-21">09/21</time>→<time datetime="2026-09-25">09/25</time> · 尚未開始</p>
+          <p class="model-card__note">未開始</p>
+        </article>
+
+        <article class="model-card model-card--todo">
+          <div class="model-card__top">
+            <h3>收款兌現</h3>
+            <span class="model-card__code">rcpt_clear</span>
+          </div>
+          <p class="model-card__pct">0%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-28">09/28</time>→<time datetime="2026-10-02">10/02</time> · 尚未開始</p>
+          <p class="model-card__note">未開始</p>
+        </article>
+
+        <article class="model-card model-card--todo">
+          <div class="model-card__top">
+            <h3>出貨業績收款兌現</h3>
+            <span class="model-card__code">deliv_perf_rcpt_clear</span>
+          </div>
+          <p class="model-card__pct">0%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-28">09/28</time>→<time datetime="2026-10-02">10/02</time> · 尚未開始</p>
+          <p class="model-card__note">未開始</p>
+        </article>
+
+        <article class="model-card model-card--todo">
+          <div class="model-card__top">
+            <h3>規劃師獎金檔</h3>
+            <span class="model-card__code">sales_bonus</span>
+          </div>
+          <p class="model-card__pct">0%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-09-28">09/28</time>→<time datetime="2026-10-02">10/02</time> · 尚未開始</p>
+          <p class="model-card__note">未開始</p>
+        </article>
+
+        <article class="model-card model-card--todo">
+          <div class="model-card__top">
+            <h3>業務主管業績</h3>
+            <span class="model-card__code">sales_mgr_perf</span>
+          </div>
+          <p class="model-card__pct">0%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-10-05">10/05</time>→<time datetime="2026-10-09">10/09</time> · 尚未開始</p>
+          <p class="model-card__note">未開始</p>
+        </article>
+
+        <article class="model-card model-card--todo">
+          <div class="model-card__top">
+            <h3>規劃師業績</h3>
+            <span class="model-card__code">sales_perf</span>
+          </div>
+          <p class="model-card__pct">0%</p>
+          <ul class="stage-list" aria-label="階段進度">
+            <li><span>模型設計</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據建模</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+            <li><span>數據測試</span><div class="stage-bar"><i style="--p:0"></i></div></li>
+          </ul>
+          <p class="model-card__due"><time datetime="2026-10-05">10/05</time>→<time datetime="2026-10-09">10/09</time> · 尚未開始</p>
+          <p class="model-card__note">未開始</p>
+        </article>
+      </div>
+
+      <footer class="progress-legend">
+        <span><i class="dot dot--done"></i>已完成</span>
+        <span><i class="dot dot--overdue"></i>逾期未完</span>
+        <span><i class="dot dot--active"></i>本週／近期</span>
+        <span><i class="dot dot--todo"></i>未開始</span>
+        <span class="progress-legend__note">整體平均約 4%｜來源：數據建模進度現況.xlsx〈獎金模型〉</span>
+      </footer>
+
+      <div class="model-gantt" aria-label="獎金模型時程甘特圖">
+        <div class="model-gantt__head">
+          <h3 class="model-gantt__title">時程甘特圖｜實際開工 → 目標完成</h3>
+          <p class="model-gantt__note">區間 2026/09/21–10/09｜藍虛線＝報告日 09/21｜藍＝進行中｜灰＝未開始</p>
+        </div>
+        <div class="model-gantt__body">
+          <svg class="model-gantt__svg" viewBox="0 0 1000 400" role="img" aria-label="九個獎金模型時程甘特圖">
+            <line x1="210" y1="36" x2="980" y2="36" stroke="#d5deea" stroke-width="1"/>
+            <text x="210" y="24" class="gantt-axis">09/21</text>
+            <text x="494" y="24" class="gantt-axis" text-anchor="middle">09/28</text>
+            <text x="777" y="24" class="gantt-axis" text-anchor="middle">10/05</text>
+            <text x="980" y="24" class="gantt-axis" text-anchor="end">10/09</text>
+
+            <line x1="210" y1="40" x2="210" y2="360" stroke="#005aff" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="216" y="54" class="gantt-today">09/21</text>
+
+            <rect x="210" y="48" width="770" height="34" fill="rgba(0,0,100,0.03)"/>
+            <rect x="210" y="82" width="770" height="34" fill="rgba(0,0,100,0.015)"/>
+            <rect x="210" y="116" width="770" height="34" fill="rgba(0,0,100,0.03)"/>
+            <rect x="210" y="150" width="770" height="34" fill="rgba(0,0,100,0.015)"/>
+            <rect x="210" y="184" width="770" height="34" fill="rgba(0,0,100,0.03)"/>
+            <rect x="210" y="218" width="770" height="34" fill="rgba(0,0,100,0.015)"/>
+            <rect x="210" y="252" width="770" height="34" fill="rgba(0,0,100,0.03)"/>
+            <rect x="210" y="286" width="770" height="34" fill="rgba(0,0,100,0.015)"/>
+            <rect x="210" y="320" width="770" height="34" fill="rgba(0,0,100,0.03)"/>
+
+            <text x="8" y="70" class="gantt-label">規劃師資料</text>
+            <text x="8" y="104" class="gantt-label">出貨業績</text>
+            <text x="8" y="138" class="gantt-label">沖款業績</text>
+            <text x="8" y="172" class="gantt-label">業績調整明細</text>
+            <text x="8" y="206" class="gantt-label">收款兌現</text>
+            <text x="8" y="240" class="gantt-label">出貨業績收款兌現</text>
+            <text x="8" y="274" class="gantt-label">規劃師獎金檔</text>
+            <text x="8" y="308" class="gantt-label">業務主管業績</text>
+            <text x="8" y="342" class="gantt-label">規劃師業績</text>
+
+            <rect x="210" y="56" width="202.6" height="18" rx="3" fill="#5c9bff" stroke="#005aff"/>
+            <text x="218" y="69" class="gantt-bar-text">9/21–9/25</text>
+            <rect x="210" y="90" width="202.6" height="18" rx="3" fill="#5c9bff" stroke="#005aff"/>
+            <text x="218" y="103" class="gantt-bar-text">9/21–9/25</text>
+            <rect x="210" y="124" width="202.6" height="18" rx="3" fill="#c5ced8" stroke="#7a8798"/>
+            <text x="218" y="137" class="gantt-bar-text">9/21–9/25</text>
+            <rect x="210" y="158" width="202.6" height="18" rx="3" fill="#c5ced8" stroke="#7a8798"/>
+            <text x="218" y="171" class="gantt-bar-text">9/21–9/25</text>
+
+            <rect x="493.7" y="192" width="202.6" height="18" rx="3" fill="#c5ced8" stroke="#7a8798"/>
+            <text x="502" y="205" class="gantt-bar-text">9/28–10/2</text>
+            <rect x="493.7" y="226" width="202.6" height="18" rx="3" fill="#c5ced8" stroke="#7a8798"/>
+            <text x="502" y="239" class="gantt-bar-text">9/28–10/2</text>
+            <rect x="493.7" y="260" width="202.6" height="18" rx="3" fill="#c5ced8" stroke="#7a8798"/>
+            <text x="502" y="273" class="gantt-bar-text">9/28–10/2</text>
+
+            <rect x="777.4" y="294" width="202.6" height="18" rx="3" fill="#c5ced8" stroke="#7a8798"/>
+            <text x="786" y="307" class="gantt-bar-text">10/5–10/9</text>
+            <rect x="777.4" y="328" width="202.6" height="18" rx="3" fill="#c5ced8" stroke="#7a8798"/>
+            <text x="786" y="341" class="gantt-bar-text">10/5–10/9</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Agent Space 資源與進度 -->
+    <section class="chapter" id="ch-agent-space">
+      <header class="chapter__head">
+        <p class="chapter__num">03</p>
+        <div>
+          <h2>Agent Space資源與進度期待</h2>
+          <p class="support">價值鏈優先序與數據中台／語意層／skill 人力配置｜截至 2026/09/21</p>
+        </div>
+      </header>
+      <figure class="chapter__asset chapter__asset--table">
+        <img
+          src="assets/agent-space-resource-progress.png"
+          alt="Agent Space 資源與進度表：優先順、價值鏈、數據中台、語意層、skill 與預計日"
+          width="994"
+          height="508"
+        />
+      </figure>
+    </section>
+
+    <!-- 04. 2026H2數據治理專案時程更新 -->
+    <section class="chapter" id="ch-schedule-update">
+      <header class="chapter__head">
+        <p class="chapter__num">04</p>
+        <div>
+          <h2>
+            <a
+              class="chapter__title-link"
+              href="https://docs.google.com/spreadsheets/d/1YfXO0YVzVNgKiQABtUm9ReZ8utq1VL4MCvY4LdxCxpg/edit?gid=326982137#gid=326982137"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="開啟 Google 試算表"
+            >2026H2數據治理專案時程更新</a>
+          </h2>
+          <p class="support">來源：2026H2數據治理專案時程更新.pptx｜點標題可開試算表｜截至 2026/09/21</p>
+        </div>
+      </header>
+      <figure class="chapter__asset">
+        <img
+          src="assets/h2-schedule-update.png"
+          alt="2026H2數據治理專案時程更新甘特圖（M6–M12）"
+          width="1920"
+          height="1080"
+        />
+      </figure>
+    </section>
+
+  </main>
+
+  <footer class="report-footer">DataGov Weekly Report · 2026/09/21</footer>
+  <script src="deck.js"></script>
+</body>
+</html>
